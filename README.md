@@ -1,7 +1,7 @@
 # Donkey-Kong-Remake
 
 ## Description
-This is a recreation of the classic Donkey Kong arcade game, where you climb ladders and dodge rolling barrels to reach the top level and save Paulina.  
+This is a recreation of the classic Donkey Kong arcade game that I made as a capstone project in my junior year of high school.
 
 This version is built in **Processing**
 
